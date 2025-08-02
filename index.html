@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Juego Educativo</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <div class="wrapper">
+    <header class="main-header">
+      <h1>🎓 Juego Educativo - ¿Qué tanto sabes?</h1>
+    </header>
+
+    <main class="container">
+      <div id="quiz-container">
+        <div id="question-container"></div>
+        <div id="image-container"></div>
+        <div id="options-container"></div>
+        <button id="next-button" class="next-btn">Siguiente</button>
+      </div>
+
+      <div id="result-container" class="hidden">
+        <h2 id="final-score"></h2>
+        <button onclick="restartQuiz()" class="next-btn">Reiniciar</button>
+      </div>
+    </main>
+
+    <footer class="main-footer">
+      <a href="https://www.youtube.com/@jdav777" target="_blank">
+        🔗 Visita mi canal de YouTube
+      </a>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
